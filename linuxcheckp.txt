@@ -1,0 +1,154 @@
+1. Linux Fundamentals
+1. What is Linux, and why is it widely used?
+
+Linux is an open-source operating system known for its stability, security, flexibility and reliability. It is widely used in servers, cloud computing, cybersecurity and embedded systems.
+
+2. What is the difference between the Linux kernel and a Linux distribution?
+
+The kernel is the core of the operating system that manages hardware and system resources. A distribution is a complete operating system built around the kernel, including software and utilities.
+
+3. Name three popular Linux distributions and their primary use cases.
+- Ubuntu: Desktop and servers.
+- Debian: Stability and servers.
+- Fedora: Development and modern technologies.
+2. Linux Filesystem
+1. What is the purpose of the root directory (/)?
+
+It is the starting point of the Linux filesystem hierarchy, containing all other directories and files.
+
+2. What is the difference between /home and /root?
+
+/home contains personal directories of regular users, while /root is the home directory of the root administrator.
+
+3. Which directory stores system configuration files?
+
+/etc.
+
+4. Which directory stores most log files?
+
+/var/log.
+3. Navigation and File Management
+1. Which command displays your current directory?
+
+pwd.
+
+2. Which command changes directories?
+
+cd.
+
+3. Which command lists the contents of a directory?
+
+ls.
+
+4. How do you create a new directory?
+
+mkdir.
+
+5. How do you create an empty file?
+
+touch.
+
+6. Which commands are used to copy, move, and delete files?
+- Copy: cp
+- Move: mv
+- Delete: rm
+4. Searching
+1. What is the difference between find and grep?
+
+find searches for files and directories, while grep searches for specific text or patterns inside files.
+
+2. Which command searches for files?
+
+find.
+
+3. Which command searches inside files?
+
+grep.
+
+4. How do wildcards help when searching?
+
+Wildcards allow matching multiple filenames or patterns using special characters such as * and ?.
+5. Basic Commands
+1. What does the echo command do?
+
+It displays text or variable values in the terminal.
+
+2. What is the purpose of the history command?
+
+It displays previously executed commands.
+
+3. What does the pipe (|) operator do?
+
+It sends the output of one command as input to another command.
+
+4. What is the difference between > and >>?
+
+> redirects output and overwrites existing content, while >> appends output without removing existing content.
+
+5. How can you access a command's manual page?
+
+Using the man command.
+6. Users and Groups
+1. What is the difference between a regular user and the root user?
+
+A regular user has limited permissions, while the root user has unrestricted administrative privileges.
+
+2. What is a group?
+
+A group is a collection of users that share permissions and access rights to system resources.
+
+3. What does the sudo command do?
+
+It allows authorized users to execute commands with elevated privileges.
+
+4. Which command displays information about the current user?
+
+whoami displays the current username, while id displays user and group information.
+7. Permissions
+1. What do the r, w, and x permissions represent?
+- r: Read.
+- w: Write.
+- x: Execute.
+2. What is the difference between file ownership and group ownership?
+
+File ownership identifies the user who owns a file, while group ownership identifies the group associated with that file.
+
+3. Which command changes file permissions?
+
+chmod.
+
+4. Which command changes file ownership?
+
+chown.
+8. Important System Files
+1. What information is stored in /etc/passwd?
+
+It stores user account information, including usernames, UIDs, GIDs, home directories and default login shells.
+
+2. Why is /etc/shadow protected?
+
+Because it stores password hashes and sensitive password-related information that must be protected against unauthorized access.
+
+3. What is the purpose of /var/log?
+
+It stores system and application logs used for monitoring, troubleshooting and security investigations.
+
+4. Which file stores the system hostname?
+
+/etc/hostname.
+9. Installation Basics
+1. What is a partition?
+
+A partition is a logical division of a physical storage device.
+
+2. What is a filesystem?
+
+A filesystem is a structure that organizes, stores and manages files on a storage device.
+
+3. What is the purpose of the swap partition?
+
+It provides additional virtual memory by using storage space when physical RAM is under pressure.
+
+4. Why is ext4 commonly used?
+
+Because it is stable, reliable, supports journaling and is widely supported by Linux distributions.
